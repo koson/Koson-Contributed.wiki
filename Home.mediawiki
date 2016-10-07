@@ -1,0 +1,205 @@
+Welcome to the Koson-Contributed wiki!
+{| style="border-spacing:3px;margin:0px -3px"
+| class="MainPageBG" style="width: 55%; border: 1px solid #cef2e0; background-color: #f5fffa; vertical-align: top; -moz-border-radius:10px" | 
+{| width="100%" cellpadding="2" cellspacing="5" style="vertical-align:top; background-color:#f5fffa; -moz-border-radius:10px"
+! style="background-color: #cef2e0; font-size: 125%; border: 1px solid #b0b0b0; text-align: left; padding-left: 7px; -moz-border-radius:7px" | วิชาที่สอน เทอม 1/2559
+|-
+| style="; font-size: 100%" |  
+=[[Y2559S1/OOAD|OOAD]]=
+
+{| class = "wikitable"
+| style="text-align:center;"| '''Week''' || style="text-align:center;"| '''Topic'''
+|-
+|style="text-align:center;"| 1
+|[https://github.com/OOAD-2559/OOAD-WEEK01  การวิเคราะห์และออกแบบโปรแกรมเชิงวัตถุ]
+|-
+|style="text-align:center;"|2
+|    [https://github.com/OOAD-2559/OOAD-WEEK02  Objects]
+|-
+|style="text-align:center;"|3
+|    [https://github.com/OOAD-2559/OOAD-WEEK03  กระบวนการพัฒนาซอฟท์แวร์]
+|-
+|style="text-align:center;"|4
+|    [https://github.com/OOAD-2559/OOAD-WEEK04  การให้นิยามวัตถุ (Abstraction)]
+|-
+|style="text-align:center;"|5
+|    [https://github.com/OOAD-2559/OOAD-WEEK05  Classification & Aggregation Abstraction]
+|-
+|style="text-align:center;"|6
+|    [https://github.com/OOAD-2559/OOAD-WEEK06  Generalization & Association Abstraction]
+|-
+|style="text-align:center;"|7
+|    [https://github.com/OOAD-2559/OOAD-WEEK07  UML introduction]
+|-
+|style="text-align:center;"|8
+|    [https://github.com/OOAD-2559/OOAD-WEEK08  Use Case Diagram]
+|-
+|style="text-align:center;"|9
+|    [https://github.com/OOAD-2559/OOAD-WEEK09  Class Diagram]
+|-
+|style="text-align:center;"|10
+|    [https://github.com/OOAD-2559/OOAD-WEEK10  Sequence Diagram]
+|-
+|    style="text-align:center;"|11
+|[https://github.com/OOAD-2559/OOAD-WEEK11  State Diagram]
+|-
+|style="text-align:center;"|12
+|    [https://github.com/OOAD-2559/OOAD-WEEK12  Case study]
+|}
+
+=[[OOP]]=
+
+{| class = "wikitable"
+| style="text-align:center;"| '''Week''' || style="text-align:center;"| '''Topic'''
+|-
+|style="text-align:center;"| 1
+|    [https://github.com/OOP-2559/WEEK01 Week 01] 
+|-
+|style="text-align:center;"|2
+|      [https://github.com/OOP-2559/WEEK02 Week 02] 
+
+|-
+|style="text-align:center;"|3
+|       [https://github.com/OOP-2559/WEEK-03 Week 03] 
+    
+|-
+|style="text-align:center;"|4
+|    [https://github.com/OOP-2559/WEEK04 Week 04] 
+
+|-
+|style="text-align:center;"|5
+|       [https://github.com/OOP-2559/WEEK05 Week 05] 
+
+|-
+|style="text-align:center;"|6
+|        [https://github.com/OOP-2559/WEEK06 Week 06] 
+
+|-
+|style="text-align:center;"|7
+|      [https://github.com/OOP-2559/WEEK-07 Week 07] 
+
+|-
+|style="text-align:center;"|8
+|        [https://github.com/OOP-2559/WEEK-08 Week 08]
+|-
+|style="text-align:center;"|9
+|       [https://github.com/OOP-2559/WEEK-08 Week 09]
+|-
+|style="text-align:center;"|10
+|        [https://github.com/OOP-2559/WEEK-08 Week 10]
+|-
+|    style="text-align:center;"|11
+|      [https://github.com/OOP-2559/WEEK-08 Week 11]
+|-
+|style="text-align:center;"|12
+|        [https://github.com/OOP-2559/WEEK-08 Week 12]
+|}
+
+=[[Desktop-Programming-Lab]]=
+{| class = "wikitable"
+| style="text-align:center;"| '''Week''' || style="text-align:center;"| '''Topic'''
+|-
+|style="text-align:center;"|1 
+|[https://github.com/Desktop-Programming-Lab-2559/LAB-01  '''เรื่อง การเขียนโปรแกรม Win32 ด้วยภาษา C''']
+[https://docs.google.com/viewer?a=v&pid=sites&srcid=a21pdGwuYWMudGh8a29zb24tdHJhY2h1fGd4OjdkODU0NWRjMzcyN2ZhMzk '''Download''': ใบงานที่ 1 การเขียนโปรแกรม Win32 ด้วยภาษา C.pdf (116k)]
+|-
+|style="text-align:center;"|2 
+|[https://github.com/Desktop-Programming-Lab-2559/LAB-02 '''การเพิ่ม message map ในโปรแกรม WIn32API''']
+[https://docs.google.com/viewer?a=v&pid=sites&srcid=a21pdGwuYWMudGh8a29zb24tdHJhY2h1fGd4OmQyYmU5ZDBlNTUzOWJkMA '''Download''': ใบงานที่ 2 การเพิ่ม message map ในโปรแกรม WIn32API.pdf (342k)]
+
+|-
+|style="text-align:center;"|3 
+|[https://github.com/Desktop-Programming-Lab-2559/LAB-03  '''การตรวจจับเหตุการณ์ที่เกิดขึ้นจากเมาส์และคีย์บอร์ด''']
+[https://docs.google.com/viewer?a=v&pid=sites&srcid=a21pdGwuYWMudGh8a29zb24tdHJhY2h1fGd4OmY5NzI1OGUwNWE0MWZmNA '''Download''': ใบงานที่ 3 การตรวจจับเหตุการณ์ที่เกิดขึ้นจากเมาส์และคีย์บอร์ด.pdf (251k)]
+
+|-
+|style="text-align:center;"|4 
+|[https://github.com/Desktop-Programming-Lab-2559/LAB-04  '''การใช้งานคำสั่งเกี่ยวกับการแสดงผลบน Text Mode ขั้นพื้นฐานในภาษา C#''']
+[https://docs.google.com/viewer?a=v&pid=sites&srcid=a21pdGwuYWMudGh8a29zb24tdHJhY2h1fGd4OjIxN2JmODk2MGUwYTRjNGM '''Download''': ใบงานที่ 4 การใช้งานค าสั่งเกี่ยวกับการแสดงผลบน Text Mode ขั้นพื้นฐานในภาษา C.pdf (199k)]
+
+|-
+|style="text-align:center;"|5 
+|[https://github.com/Desktop-Programming-Lab-2559/LAB-05  '''การใช้งานคำสั่ง Console.WriteLine()''']
+[https://docs.google.com/viewer?a=v&pid=sites&srcid=a21pdGwuYWMudGh8a29zb24tdHJhY2h1fGd4OjZkNGQ3ZjJmZDgzOTcxYjY '''Download''': ใบงานที่ 5 การใช้งานค าสั่ง Console.WriteLine().pdf (232k)]
+
+|-
+|style="text-align:center;"|6 
+|[https://github.com/Desktop-Programming-Lab-2559/LAB-06 '''การใช้งานคำสั่ง Console.Read() และ Console.ReadLine()''']
+[https://docs.google.com/viewer?a=v&pid=sites&srcid=a21pdGwuYWMudGh8a29zb24tdHJhY2h1fGd4OjE4YTA4NmVlNWRmZDEzMTU '''Download''': ใบงานที่ 6 การใช้งานค าสั่ง Console.Read() และ Console.ReadLine().pdf (166k)]
+
+|-
+|style="text-align:center;"|7 
+|[https://github.com/Desktop-Programming-Lab-2559/LAB-07  '''พื้นฐานภาษา C#''']
+[https://docs.google.com/viewer?a=v&pid=sites&srcid=a21pdGwuYWMudGh8a29zb24tdHJhY2h1fGd4OjQ1YjNkM2I0NGRhMjJjNjU '''Download''': ใบงานที่ 7 พื้นฐานภาษา C.pdf (277k)]
+
+|-
+|style="text-align:center;"|8 
+|[https://github.com/Desktop-Programming-Lab-2559/LAB-08  '''การเปลี่ยนทิศทางการทำงานของโปรแกรม''']
+[https://docs.google.com/viewer?a=v&pid=sites&srcid=a21pdGwuYWMudGh8a29zb24tdHJhY2h1fGd4OjNkYjUzNmJmNjc4NTY0OWY '''Download''': ใบงานที่ 8 การเปลี่ยนทิศทางการทำงานของโปรแกรม.pdf (348k)]
+
+|-
+|style="text-align:center;"|9 
+|[https://github.com/Desktop-Programming-Lab-2559/LAB-09  '''การเขียนโปรแกรมกราฟฟิกส์ด้วย GDI+ (1)''']
+[https://docs.google.com/viewer?a=v&pid=sites&srcid=a21pdGwuYWMudGh8a29zb24tdHJhY2h1fGd4OjEwMWM0Nzc5NTJlMjg4MTQ '''Download''': ใบงานที่ 9 การเขียนโปรแกรมกราฟิกส์ด้วย GDI+ (1).pdf (352k)]
+
+|-
+|style="text-align:center;"|10 
+|[https://github.com/Desktop-Programming-Lab-2559/LAB-10  '''การเขียนโปรแกรมกราฟิกส์ด้วย GDI+ (2)''']
+[https://docs.google.com/viewer?a=v&pid=sites&srcid=a21pdGwuYWMudGh8a29zb24tdHJhY2h1fGd4OjQwMzM0NWE4YjhjMjE4NTQ '''Download''': ใบงานที่ 10 การเขียนโปรแกรมกราฟิกส์ด้วย GDI+ (2).pdf (359k)]
+
+|-
+|style="text-align:center;"|11 
+|[https://github.com/Desktop-Programming-Lab-2559/LAB-11  '''การเขียนโปรแกรมกราฟิกส์ด้วย GDI+ (3)''']
+[https://docs.google.com/viewer?a=v&pid=sites&srcid=a21pdGwuYWMudGh8a29zb24tdHJhY2h1fGd4OjRlMDEyNjc4YzZhYzY1M2U '''Download''': ใบงานที่ 11 การเขียนโปรแกรมกราฟิกส์ด้วย GDI+ (3).pdf (306k)]
+
+|-
+|style="text-align:center;"|12 
+|[https://github.com/Desktop-Programming-Lab-2559/LAB-12  '''การเขียนโปรแกรมกราฟิกส์ด้วย GDI+ (4)''']
+[https://docs.google.com/viewer?a=v&pid=sites&srcid=a21pdGwuYWMudGh8a29zb24tdHJhY2h1fGd4OjY3OGRkZTlkMTI5ODI2YTY '''Download''': ใบงานที่ 12 การเขียนโปรแกรมกราฟิกส์ด้วย GDI+ (4).pdf (261k)]
+|}
+
+|-
+|}
+
+
+| class="MainPageBG" style="width: 45%; border: 1px solid #cedff2; background-color: #f5faff; vertical-align: top; -moz-border-radius:10px" |
+{| width="100%" cellpadding="2" cellspacing="5" style="vertical-align:top; background-color:#f5faff; -moz-border-radius:10px"
+! style="background-color: #cedff2; font-size: 125%; border: 1px solid #b0b0b0; text-align: left; padding-left: 7px; -moz-border-radius:7px" |   เรื่องทั่วไป
+|-
+| style="color:#000" | 
+|-
+|
+
+==Software & Programming==
+
+*[https://www.tutorialspoint.com/developers_best_practices/index.htm developers_best_practices]
+
+=[[Main_Page/embedded|Embedded System]]=
+|- 
+|
+'''Links to website'''
+
+[http://www.socialledge.com/sjsu/index.php?title=Main_Page SJSU Embedded system]
+
+[https://sites.google.com/site/johnkneenmicrocontrollers/home John Kneen: Microcontrollers]
+
+[http://siwawi.bauing.uni-kl.de/avr_projects/arm_projects/index.html avr_projects]
+
+[https://forum.sparkfun.com/viewforum.php?f=11 Everything ARM and LPC]
+
+[http://www.jcwren.com/arm/ LPC2148 demo code ]
+
+
+==[[Math]]==
+
+
+[[Math/Examples| MathJax Examples]]
+
+[[Math/MathJax/Basic|MathJax Basic]]
+
+[[Math/Trigonometry/sin_2x| example]] 
+
+https://m.mediawiki.org/wiki/Extension:ExternalUML
+
+
+[https://www.mediawiki.org/w/index.php?title=Extension:Math&oldid=1949155#On_a_shared_host_with_no_shell_access setup math extension]
